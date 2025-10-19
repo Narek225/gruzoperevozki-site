@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Грузоперевозки по России — от Газели до фуры</title>
+  <meta name="description" content="Надёжные и быстрые грузоперевозки по России. Газели, фуры, сборные грузы. Работаем без посредников." />
+  <meta name="keywords" content="грузоперевозки, сборные грузы, газель, фура, доставка, логистика, переезды" />
+  <meta name="robots" content="index, follow" />
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles/styles.css') }}" />
+  <script src="{{ url_for('static', filename='scripts/main.js') }}"></script>
+
+  <!-- Yandex.Metrika counter -->
+  <script type="text/javascript">
+    (function(m,e,t,r,i,k,a){
+      m[i]=m[i]||function(){
+        (m[i].a=m[i].a||[]).push(arguments)
+      };
+      m[i].l=1*new Date();
+      k=e.createElement(t),
+      a=e.getElementsByTagName(t)[0],
+      k.async=1;
+      k.src=r;
+      a.parentNode.insertBefore(k,a)
+    })
+    (window, document, "script", "https://mc.yandex.ru/metrika/tag.js", "ym");
+
+    ym(XXXXXXXXX, "init", {
+      clickmap:true,
+      trackLinks:true,
+      accurateTrackBounce:true,
+      webvisor:true
+    });
+  </script>
+  <noscript><div><img src="https://mc.yandex.ru/watch/XXXXXXXXX" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+  <!-- /Yandex.Metrika counter -->
+</head>
+<body>
+
+  <!-- Hero Section -->
+  <header class="hero reveal">
+    <div class="container">
+      <h1>Грузоперевозки от Газели до фуры</h1>
+      <p>Сборные грузы по всей России</p>
+      <a href="#form" class="btn">Оставить заявку</a>
+    </div>
+  </header>
+
+  <!-- Trust Section -->
+<section class="why-me section reveal">
+  <div class="container">
+    <h2 id="whyTitle">Почему выбирают меня?</h2>
+    <img src="{{ url_for('static', filename='images/n3.jpg') }}" alt="Опыт и надёжность в грузоперевозках" class="section-banner" />
+    <p id="whyText">
+      Более 15 лет я профессионально занимаюсь грузоперевозками по всей России, обеспечивая надёжность и качество на каждом этапе сотрудничества. Я лично контролирую все процессы — от приёма заявки до безопасной и своевременной доставки вашего груза.<br><br>
+
+      Моя специализация — это перевозки любого объёма: от небольших сборных грузов до крупных заказов на газели, фуре и более крупной технике. Благодаря этому подходу, вы получаете индивидуальное решение, оптимальное по цене и срокам.<br><br>
+
+      Я работаю без посредников, что гарантирует прозрачность и честность в отношениях с клиентами. Вам не нужно беспокоиться о скрытых комиссиях или задержках — вся ответственность лежит на мне лично.<br><br>
+
+      Среди моих услуг: сборные грузы, домашние и офисные переезды, доставка строительных материалов, а также перевозки по ключевым трассам, включая М4 Дон. Мои клиенты ценят индивидуальный подход, профессионализм и постоянную связь на всех этапах перевозки.<br><br>
+
+      Если вы ищете надёжного и проверенного партнёра для грузоперевозок — обращайтесь. Мой опыт и ответственность станут залогом успеха вашего заказа.
+    </p>
+  </div>
+</section>
+
+
+  <!-- Services -->
+  <section class="services section reveal">
+    <div class="container">
+      <h2>Услуги</h2>
+      <img src="{{ url_for('static', filename='images/n2.jpg') }}" alt="Услуги грузоперевозки" class="section-banner" />
+      <ul class="services-list">
+        <li>Грузоперевозки от Газели до фуры</li>
+        <li>Сборные грузы</li>
+        <li>Домашние и офисные переезды</li>
+        <li>Доставка стройматериалов</li>
+        <li>Работа по трассе М4 ДОН</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Advantages -->
+  <section class="advantages section reveal">
+    <div class="container">
+      <h2>Мои преимущества</h2>
+      <img src="{{ url_for('static', filename='images/n5.jpg') }}" alt="Преимущества и маршруты" class="section-banner" />
+      <div class="adv-list">
+        <div class="adv-item">Без посредников</div>
+        <div class="adv-item">Оплата по счёту или на карту</div>
+        <div class="adv-item">ИП — легальная работа</div>
+        <div class="adv-item">Индивидуальный подход</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Form -->
+  <section class="contact-form section reveal" id="form">
+    <div class="container">
+      <h2>Оставьте заявку</h2>
+      <img src="{{ url_for('static', filename='images/n4.jpg') }}" alt="Быстрая доставка" class="section-banner" />
+      <form id="contactForm" action="/submit" method="POST" autocomplete="on">
+        <label for="name">Ваше имя</label>
+        <input type="text" id="name" name="name" placeholder="Введите ваше имя" required autocomplete="name" />
+
+        <label for="contact">Телефон или Email</label>
+        <input type="text" id="contact" name="contact" placeholder="+7 123 456 7890 или example@mail.com" required autocomplete="tel email" />
+
+        <label for="message">Сообщение (необязательно)</label>
+        <textarea id="message" name="message" rows="4" placeholder="Ваше сообщение" autocomplete="off"></textarea>
+
+        <button type="submit" class="btn">Отправить</button>
+      </form>
+      <div id="formMessage" class="form-message"></div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer reveal">
+    <div class="container">
+      <h3>Связаться с нами</h3>
+      <p>Телефон: +7 (000) 000-00-00</p>
+      <p>
+        Telegram | WhatsApp |
+        <a href="mailto:narek.hovakyan@mail.ru" class="email-link">Email</a>
+      </p>
+    </div>
+  </footer>
+
+</body>
+</html>
